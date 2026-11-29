@@ -1,0 +1,59 @@
+{
+	"name": "ds_bronze_sucursales",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_storage_delivery",
+			"type": "LinkedServiceReference"
+		},
+		"folder": {
+			"name": "bronze"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "sucursales.csv",
+				"container": "bronze"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "sucursal_id",
+				"type": "String"
+			},
+			{
+				"name": "restaurante_id",
+				"type": "String"
+			},
+			{
+				"name": "nombre_sucursal",
+				"type": "String"
+			},
+			{
+				"name": "ciudad",
+				"type": "String"
+			},
+			{
+				"name": "zona",
+				"type": "String"
+			},
+			{
+				"name": "direccion",
+				"type": "String"
+			},
+			{
+				"name": "capacidad_mesas",
+				"type": "String"
+			},
+			{
+				"name": "tiene_delivery",
+				"type": "String"
+			}
+		]
+	}
+}

@@ -1,0 +1,59 @@
+{
+	"name": "ds_bronze_entregas",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_storage_delivery",
+			"type": "LinkedServiceReference"
+		},
+		"folder": {
+			"name": "bronze"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "entregas.csv",
+				"container": "bronze"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "entrega_id",
+				"type": "String"
+			},
+			{
+				"name": "pedido_id",
+				"type": "String"
+			},
+			{
+				"name": "repartidor_id",
+				"type": "String"
+			},
+			{
+				"name": "hora_salida",
+				"type": "String"
+			},
+			{
+				"name": "hora_entrega",
+				"type": "String"
+			},
+			{
+				"name": "tiempo_entrega_min",
+				"type": "String"
+			},
+			{
+				"name": "distancia_km",
+				"type": "String"
+			},
+			{
+				"name": "estado_entrega",
+				"type": "String"
+			}
+		]
+	}
+}

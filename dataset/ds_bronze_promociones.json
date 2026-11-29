@@ -1,0 +1,51 @@
+{
+	"name": "ds_bronze_promociones",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_storage_delivery",
+			"type": "LinkedServiceReference"
+		},
+		"folder": {
+			"name": "bronze"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "promociones.csv",
+				"container": "bronze"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "promocion_id",
+				"type": "String"
+			},
+			{
+				"name": "nombre_promocion",
+				"type": "String"
+			},
+			{
+				"name": "fecha_inicio",
+				"type": "String"
+			},
+			{
+				"name": "fecha_fin",
+				"type": "String"
+			},
+			{
+				"name": "porcentaje_descuento",
+				"type": "String"
+			},
+			{
+				"name": "canal_aplicable",
+				"type": "String"
+			}
+		]
+	}
+}

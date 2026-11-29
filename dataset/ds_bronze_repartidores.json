@@ -1,0 +1,51 @@
+{
+	"name": "ds_bronze_repartidores",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_storage_delivery",
+			"type": "LinkedServiceReference"
+		},
+		"folder": {
+			"name": "bronze"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobStorageLocation",
+				"fileName": "repartidores.csv",
+				"container": "bronze"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": [
+			{
+				"name": "repartidor_id",
+				"type": "String"
+			},
+			{
+				"name": "nombre_repartidor",
+				"type": "String"
+			},
+			{
+				"name": "tipo_vehiculo",
+				"type": "String"
+			},
+			{
+				"name": "ciudad_base",
+				"type": "String"
+			},
+			{
+				"name": "fecha_alta",
+				"type": "String"
+			},
+			{
+				"name": "activo",
+				"type": "String"
+			}
+		]
+	}
+}
